@@ -1,14 +1,171 @@
 
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: white;
+    background-color: #101010;
+    color: white;
+}
+
+/* PRESENTACION */
+
+.contenedor {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    font-family: Arial;
+    padding: 30px 20px;
+}
+
+.etiqueta {
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
 }
 
 h1 {
-    color: orange;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.4;
 }
 
-p {
-    color: blue;
+h1 span {
+    color: #ff851b;
 }
+
+.contenedor h2 {
+    color: #00e5ff;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.contenedor p {
+    color: #bdbdbd;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* BOTON NARANJA */
+
+.btn-naranja {
+    background-color: #ff851b;
+    color: #101010;
+}
+
+.btn-naranja:hover {
+    background-color: transparent;
+    color: #ff851b;
+    border: 1px solid #ff851b;
+    transform: translateY(-5px);
+}
+
+/* BOTON CIAN */
+
+.btn-cian {
+    background-color: #00e5ff;
+    color: #101010;
+}
+
+.btn-cian:hover {
+    background-color: transparent;
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+    transform: translateY(-5px);
+}
+
+/* BOTON NEGRO */
+
+.btn-negro {
+    background-color: #292929;
+    color: white;
+    border: 1px solid #555;
+}
+
+.btn-negro:hover {
+    background-color: #ff851b;
+    color: #101010;
+    border-color: #ff851b;
+    transform: translateY(-5px);
+}
+
+/* SECCIONES */
+
+.seccion {
+    min-height: 220px;
+    padding: 55px 20px;
+    text-align: center;
+    border-top: 1px solid #292929;
+}
+
+.seccion h2 {
+    color: #ff851b;
+    margin-bottom: 15px;
+}
+
+.seccion p {
+    color: #bdbdbd;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .contenedor h2 {
+        font-size: 18px;
+    }
+
+    .contenedor p {
+        font-size: 14px;
+    }
+
+    .botones {
+        flex-direction: column;
+        width: 80%;
+    }
+
+    .btn {
+        text-align: center;
+    }
+
+}
+
